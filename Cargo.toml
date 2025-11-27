@@ -1,0 +1,12 @@
+[package]
+name = "wasm_test"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = [".","wasi_binary"]
+
+[dependencies]
+anyhow="1"
+wasmtime={version="39.0.1",features=["runtime","component-model"]}
+wasmtime-wasi="39.0.1"
